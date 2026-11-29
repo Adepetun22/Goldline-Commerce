@@ -1,6 +1,7 @@
 import Image from 'next/image';
 import { Header, Footer } from '@/components';
 import WatchEngineDisplay from '@/app/components/WatchEngineDisplay';
+import WatchImage3DDisplay from '@/app/components/WatchImage3DDisplay';
 
 export default function Home() {
   return (
@@ -201,14 +202,7 @@ export default function Home() {
             </div>
             <div className="flex items-center justify-center w-full">
               <div className="relative w-full aspect-square max-h-[504px]">
-                <Image
-                  src="/images/full-gold-watch0.png"
-                  alt="Full gold watch"
-                  fill
-                  className="object-cover"
-                  priority
-                  sizes="(max-width: 1023px) 100vw, 50vw"
-                />
+                <WatchImage3DDisplay />
               </div>
             </div>
           </div>

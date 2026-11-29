@@ -5,8 +5,12 @@ import { Canvas, useFrame } from '@react-three/fiber';
 import { useGLTF, Environment, OrbitControls } from '@react-three/drei';
 import * as THREE from 'three';
 
-function WatchModel() {
-  const { scene } = useGLTF('/models/Black-metal-watch.glb');
+interface WatchEngine3DViewerProps {
+  model?: string;
+}
+
+function WatchModel({ model }: { model: string }) {
+  const { scene } = useGLTF(model);
   const ref = useRef<THREE.Group>(null);
 
   useFrame((_, delta) => {
@@ -20,7 +24,7 @@ function WatchModel() {
   );
 }
 
-export default function WatchEngine3DViewer() {
+export default function WatchEngine3DViewer({ model = '/models/Black-metal-watch.glb' }: WatchEngine3DViewerProps) {
   return (
     <Canvas
       shadows
@@ -40,7 +44,7 @@ export default function WatchEngine3DViewer() {
         />
         <pointLight position={[-4, 2, -3]} intensity={0.8} color="#ecc246" />
         <Environment preset="city" />
-        <WatchModel />
+        <WatchModel model={model} />
         <OrbitControls
           enableZoom={false}
           enablePan={false}
