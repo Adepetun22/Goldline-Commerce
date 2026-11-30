@@ -115,7 +115,7 @@ export function MobileHeader({ isScrolled }: MobileHeaderProps) {
                   key={item.label}
                   href={item.href}
                   onClick={closeMenu}
-                  className="text-[#e5e2e1] font-inter text-2xl leading-8 font-medium uppercase tracking-[-0.5px] hover:text-[#ecc246] transition-colors duration-200 pb-4 border-b border-[#353534]"
+                  className="text-[#d1c5af] font-inter text-base leading-6 font-semibold tracking-[0.28px] hover:text-[#ecc246] transition-colors duration-200 pb-4 border-b border-[#353534]"
                 >
                   {item.label}
                 </Link>

@@ -21,8 +21,8 @@ export default function WatchImage3DDisplay() {
           src="/images/full-gold-watch0.png"
           alt="Full gold watch"
           fill
-          className="object-cover"
-          priority
+          className="object-contain"
+          loading="lazy"
           sizes="(max-width: 1023px) 100vw, 50vw"
         />
       )}

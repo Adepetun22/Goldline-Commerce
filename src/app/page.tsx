@@ -421,7 +421,7 @@ export default function Home() {
               </div>
             </div>
             <div className="pt-6 flex flex-col gap-0 items-start justify-start self-stretch shrink-0 h-[72px] relative">
-              <div className="bg-[#ecc246] rounded pt-[13.5px] pb-[14.5px] flex flex-col gap-0 items-center justify-center self-stretch shrink-0 h-12 relative">
+              <div className="bg-[#ecc246] rounded pt-[13.5px] pb-[14.5px] flex flex-col gap-0 items-center justify-center self-stretch shrink-0 h-12 relative cursor-pointer">
                 <div className="text-[#3d2e00] text-center font-['Inter-SemiBold',_sans-serif] text-sm leading-5 font-semibold uppercase relative flex items-center justify-center" style={{ letterSpacing: '0.7px' }}>
                   CONFIGURE EDITION
                 </div>
@@ -480,7 +480,7 @@ export default function Home() {
               </div>
             </div>
             <div className="pt-6 flex flex-col gap-0 items-start justify-start self-stretch shrink-0 h-[72px] relative">
-              <div className="bg-[#353534] rounded pt-[13.5px] pb-[14.5px] flex flex-col gap-0 items-center justify-center self-stretch shrink-0 h-12 relative">
+              <div className="bg-[#353534] rounded pt-[13.5px] pb-[14.5px] flex flex-col gap-0 items-center justify-center self-stretch shrink-0 h-12 relative cursor-pointer">
                 <div className="text-[#e5e2e1] text-center font-['Inter-SemiBold',_sans-serif] text-sm leading-5 font-semibold uppercase relative flex items-center justify-center" style={{ letterSpacing: '0.7px' }}>
                   CONFIGURE EDITION
                 </div>
@@ -539,7 +539,7 @@ export default function Home() {
               </div>
             </div>
             <div className="pt-6 flex flex-col gap-0 items-start justify-start self-stretch shrink-0 h-[72px] relative">
-              <div className="bg-[#353534] rounded pt-[13.5px] pb-[14.5px] flex flex-col gap-0 items-center justify-center self-stretch shrink-0 h-12 relative">
+              <div className="bg-[#353534] rounded pt-[13.5px] pb-[14.5px] flex flex-col gap-0 items-center justify-center self-stretch shrink-0 h-12 relative cursor-pointer">
                 <div className="text-[#e5e2e1] text-center font-['Inter-SemiBold',_sans-serif] text-sm leading-5 font-semibold uppercase relative flex items-center justify-center" style={{ letterSpacing: '0.7px' }}>
                   INQUIRE ALLOCATION
                 </div>
