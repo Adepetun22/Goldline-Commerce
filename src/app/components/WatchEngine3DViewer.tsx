@@ -24,14 +24,23 @@ function WatchModel({ model }: { model: string }) {
   );
 }
 
+function Loader() {
+  return (
+    <div className="absolute inset-0 z-50 flex flex-col items-center justify-center bg-[#0e0e0e]/90 backdrop-blur-sm">
+      <div className="w-10 h-10 border-4 border-[#353534] border-t-[#ECC246] rounded-full animate-spin"></div>
+      <div className="mt-2 text-[#e5e2e1] font-inter text-xs uppercase tracking-[1.2px]">Loading model</div>
+    </div>
+  );
+}
+
 export default function WatchEngine3DViewer({ model = '/models/Black-metal-watch.glb' }: WatchEngine3DViewerProps) {
   return (
-    <Canvas
-      shadows
-      camera={{ position: [0, 0, 5], fov: 35 }}
-      style={{ width: '100%', height: '100%', display: 'block' }}
-    >
-      <Suspense fallback={null}>
+    <Suspense fallback={<Loader />}>
+      <Canvas
+        shadows
+        camera={{ position: [0, 0, 5], fov: 35 }}
+        style={{ width: '100%', height: '100%', display: 'block' }}
+      >
         <hemisphereLight args={['#c8a84b', '#1a1a1a', 0.6]} />
         <spotLight
           position={[5, 8, 5]}
@@ -51,7 +60,7 @@ export default function WatchEngine3DViewer({ model = '/models/Black-metal-watch
           minPolarAngle={Math.PI / 6}
           maxPolarAngle={Math.PI / 1.5}
         />
-      </Suspense>
-    </Canvas>
+      </Canvas>
+    </Suspense>
   );
 }
