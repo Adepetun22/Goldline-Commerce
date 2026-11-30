@@ -1,9 +1,9 @@
 'use client';
 
-import { useState, useRef, useEffect, lazy, Suspense } from 'react';
+import { useState, useRef, useEffect, Suspense } from 'react';
 import Image from 'next/image';
 
-const WatchEngine3DViewer = lazy(() => import('./WatchEngine3DViewer'));
+import WatchEngine3DViewer from './WatchEngine3DViewer';
 
 export default function WatchEngineDisplay() {
   const [showVideo, setShowVideo] = useState(true);
@@ -56,7 +56,7 @@ export default function WatchEngineDisplay() {
       {show3D && (
         <div className="absolute inset-0 z-[5]" style={{ width: '100%', height: '100%' }}>
           <Suspense fallback={null}>
-            <WatchEngine3DViewer />
+            <WatchEngine3DViewer lighting="bright" />
           </Suspense>
         </div>
       )}

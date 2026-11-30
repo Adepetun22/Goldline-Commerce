@@ -5,8 +5,14 @@ import { Canvas, useFrame } from '@react-three/fiber';
 import { useGLTF, Environment, OrbitControls } from '@react-three/drei';
 import * as THREE from 'three';
 
+// Preload both GLB models so they are cached before the user clicks.
+// This makes useGLTF() return from cache instantly on click.
+useGLTF.preload('/models/Black-metal-watch.glb');
+useGLTF.preload('/models/Gold-watch3D.glb');
+
 interface WatchEngine3DViewerProps {
   model?: string;
+  lighting?: 'default' | 'bright';
 }
 
 function WatchModel({ model }: { model: string }) {
@@ -33,25 +39,39 @@ function Loader() {
   );
 }
 
-export default function WatchEngine3DViewer({ model = '/models/Black-metal-watch.glb' }: WatchEngine3DViewerProps) {
+export default function WatchEngine3DViewer({ model = '/models/Black-metal-watch.glb', lighting = 'default' }: WatchEngine3DViewerProps) {
+  const isBright = lighting === 'bright';
+
   return (
     <Suspense fallback={<Loader />}>
       <Canvas
         shadows
+        dpr={[1, 2]}
         camera={{ position: [0, 0, 5], fov: 35 }}
         style={{ width: '100%', height: '100%', display: 'block' }}
       >
-        <hemisphereLight args={['#c8a84b', '#1a1a1a', 0.6]} />
+        <hemisphereLight
+          args={['#c8a84b', '#1a1a1a', isBright ? 2.2 : 0.6]}
+        />
         <spotLight
           position={[5, 8, 5]}
           angle={0.3}
           penumbra={0.8}
-          intensity={2.5}
+          intensity={isBright ? 12.0 : 2.5}
           castShadow
           shadow-mapSize={[1024, 1024]}
           color="#ffe8a0"
         />
-        <pointLight position={[-4, 2, -3]} intensity={0.8} color="#ecc246" />
+        <pointLight
+          position={[-4, 2, -3]}
+          intensity={isBright ? 4.0 : 0.8}
+          color="#ecc246"
+        />
+        <pointLight
+          position={[4, -2, 4]}
+          intensity={isBright ? 3.0 : 0}
+          color="#ffffff"
+        />
         <Environment preset="city" />
         <WatchModel model={model} />
         <OrbitControls
