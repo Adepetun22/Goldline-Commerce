@@ -20,6 +20,30 @@ You can start editing the page by modifying `app/page.tsx`. The page auto-update
 
 This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
 
+## Page Implementation & Technical Stack
+
+### Core Implementation
+The Goldline landing page project is built using Next.js 14 with the App Router architecture, enabling a modern, component-based development approach.
+
+### 3D Dependencies & Visualization
+The project leverages Three.js for 3D rendering, creating an immersive experience for visualizing gold price data:
+- **Three.js**: Core 3D library for rendering the interactive gold price visualization
+- **React Three Fiber**: React renderer for Three.js, allowing declarative 3D components
+- **Drei**: Useful helpers and abstractions for React Three Fiber
+- **Framer Motion**: For smooth animations and transitions within the 3D space
+
+### Styling & UI Components
+- **Tailwind CSS**: Utility-first CSS framework for styling the application
+- **Shadcn/ui**: High-quality component library providing pre-built UI components
+- **Lucide React**: Beautiful & consistent icon library for UI elements
+
+### Performance Optimization
+- **Next.js Image Optimization**: Automatically optimizes images for better performance
+- **Dynamic Imports**: Code splitting for 3D components to reduce initial bundle size
+- **Web Workers**: Offloading heavy computations for data processing to maintain UI responsiveness
+
+The project demonstrates advanced web development techniques by combining the React ecosystem with powerful 3D visualization capabilities, creating an engaging and informative platform for gold price tracking.
+
 ## Learn More
 
 To learn more about Next.js, take a look at the following resources:
@@ -28,9 +52,3 @@ To learn more about Next.js, take a look at the following resources:
 - [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
 
 You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
