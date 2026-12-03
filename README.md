@@ -8,7 +8,7 @@ The project leverages Three.js for 3D rendering, creating an immersive experienc
 - **Three.js**: Core 3D library for rendering the interactive gold price visualization
 - **React Three Fiber**: React renderer for Three.js, allowing declarative 3D components
 - **Drei**: Useful helpers and abstractions for React Three Fiber
-- **Framer Motion**: For smooth animations and transitions within the 3D space
+- **Postprocessing**: For smooth animations and transitions within the 3D space
 
 ### Styling & UI Components
 - **Tailwind CSS**: Utility-first CSS framework for styling the application
