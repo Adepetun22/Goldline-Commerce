@@ -1,7 +1,3 @@
-
-https://github.com/user-attachments/assets/0f4d422d-7010-4910-8854-384b1b90011d
-Uploading output_progressive_313236c7-ec6a-4583-a615-0f8431ac2522 (1) (1).mp4…
-
 ## Page Implementation & Technical Stack
 
 ### Core Implementation
@@ -13,6 +9,8 @@ The project leverages Three.js for 3D rendering, creating an immersive experienc
 - **React Three Fiber**: React renderer for Three.js, allowing declarative 3D components
 - **Drei**: Useful helpers and abstractions for React Three Fiber
 - **Postprocessing**: For smooth animations and transitions within the 3D space
+
+https://github.com/user-attachments/assets/554c4d8b-4b74-4beb-9fb9-b7ff694adb0e
 
 ### Styling & UI Components
 - **Tailwind CSS**: Utility-first CSS framework for styling the application
